@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Youssef Amr - Web Developer Portfolio">
+  <title>Youssef Amr | Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Y<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <button class="language-btn" id="languageBtn" type="button">العربية</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <span class="eyebrow" data-i18n="heroEyebrow">WELCOME TO MY PORTFOLIO</span>
+
+        <h1>
+          <span data-i18n="heroHello">Hello, I'm</span>
+          <span class="gradient-text">Youssef Amr</span>
+        </h1>
+
+        <h2 data-i18n="heroRole">Creative Web Developer</h2>
+
+        <p data-i18n="heroDescription">
+          I build modern, creative and responsive websites that turn ideas into reality.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" data-i18n="heroButton1">Explore My Work</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="heroButton2">Contact Me</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <span>•</span>
+          <span data-i18n="heroLocation">Based in Egypt</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="code-card">
+          <div class="code-top">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <span>my-portfolio.html</span>
+          </div>
+
+          <div class="code-content">
+            <p><span class="code-purple">&lt;html&gt;</span></p>
+            <p class="indent"><span class="code-blue">&lt;h1&gt;</span></p>
+            <p class="indent-two">Hello, World!</p>
+            <p class="indent"><span class="code-blue">&lt;/h1&gt;</span></p>
+            <p class="indent"><span class="code-purple">&lt;developer&gt;</span></p>
+            <p class="indent-two code-green">Youssef Amr</p>
+            <p class="indent"><span class="code-purple">&lt;/developer&gt;</span></p>
+            <p><span class="code-purple">&lt;/html&gt;</span></p>
+          </div>
+
+          <div class="code-footer">
+            <span class="status-dot"></span>
+            <span data-i18n="codeStatus">Building something awesome...</span>
+          </div>
+        </div>
+
+        <div class="floating-tag tag-html">HTML5</div>
+        <div class="floating-tag tag-css">CSS3</div>
+        <div class="floating-tag tag-js">JS</div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down">↓</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <span class="eyebrow" data-i18n="aboutEyebrow">GET TO KNOW ME</span>
+        <h2 data-i18n="aboutTitle">About <span class="gradient-text">Me</span></h2>
+        <p data-i18n="aboutSubtitle">A little introduction about who I am.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-icon">✦</div>
+        <div>
+          <h3 data-i18n="aboutCardTitle">I'm Youssef Amr</h3>
+          <p data-i18n="aboutText">
+            I'm a beginner web developer passionate about creating beautiful websites.
+            I'm learning HTML and CSS, improving my skills, and working toward building
+            professional web experiences.
+          </p>
+          <div class="about-tags">
+            <span data-i18n="aboutTag1">Creative</span>
+            <span data-i18n="aboutTag2">Hardworking</span>
+            <span data-i18n="aboutTag3">Always Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <span class="eyebrow" data-i18n="skillsEyebrow">WHAT I WORK WITH</span>
+        <h2 data-i18n="skillsTitle">My <span class="gradient-text">Skills</span></h2>
+        <p data-i18n="skillsSubtitle">Technologies I'm learning and using.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon html-icon">5</div>
+          <h3>HTML5</h3>
+          <p data-i18n="htmlDescription">Building the structure of websites.</p>
+          <div class="skill-line"><span style="width:85%"></span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon css-icon">#</div>
+          <h3>CSS3</h3>
+          <p data-i18n="cssDescription">Styling and creating responsive designs.</p>
+          <div class="skill-line"><span style="width:75%"></span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon js-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p data-i18n="jsDescription">Currently learning interactive web development.</p>
+          <div class="skill-line"><span style="width:25%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading reveal">
+        <span class="eyebrow" data-i18n="servicesEyebrow">WHAT I CAN DO</span>
+        <h2 data-i18n="servicesTitle">My <span class="gradient-text">Services</span></h2>
+        <p data-i18n="servicesSubtitle">Simple ideas, turned into beautiful websites.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">✧</div>
+          <h3 data-i18n="service1Title">Landing Pages</h3>
+          <p data-i18n="service1Text">Modern landing pages for products, brands and businesses.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">▣</div>
+          <h3 data-i18n="service2Title">Business Websites</h3>
+          <p data-i18n="service2Text">Clean websites that help businesses present their work online.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">◈</div>
+          <h3 data-i18n="service3Title">Responsive Design</h3>
+          <p data-i18n="service3Text">Websites that work smoothly on phones, tablets and computers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <span class="eyebrow" data-i18n="projectsEyebrow">MY RECENT WORK</span>
+        <h2 data-i18n="projectsTitle">Featured <span class="gradient-text">Projects</span></h2>
+        <p data-i18n="projectsSubtitle">A selection of projects I've been working on.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-preview moda-preview">
+            <span class="preview-label">MODA</span>
+            <div class="preview-shape shape-one"></div>
+            <div class="preview-shape shape-two"></div>
+            <span class="preview-caption">STREETWEAR</span>
+          </div>
+
+          <div class="project-info">
+            <span class="project-type" data-i18n="projectType1">Fashion Website</span>
+            <h3>Moda</h3>
+            <p data-i18n="project1Text">
+              A modern streetwear website concept for a local fashion brand in Alexandria.
+            </p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-preview perfume-preview">
+            <span class="perfume-symbol">✧</span>
+            <span class="perfume-title" data-i18n="perfumePreview">PERFUME WORLD</span>
+            <span class="perfume-subtitle">LUXURY COLLECTION</span>
+          </div>
+
+          <div class="project-info">
+            <span class="project-type" data-i18n="projectType2">E-commerce Concept</span>
+            <h3 data-i18n="perfumeProjectName">Perfume World</h3>
+            <p data-i18n="project2Text">
+              A classic bilingual perfume catalog displaying different brands and prices.
+            </p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <span class="eyebrow" data-i18n="contactEyebrow">LET'S WORK TOGETHER</span>
+        <h2 data-i18n="contactTitle">Have a project in mind?</h2>
+        <p data-i18n="contactText">Have an idea for a website? Let's talk about it.</p>
+
+        <div class="contact-buttons">
+          <a
+            class="btn btn-whatsapp"
+            href="https://wa.me/201094453249?text=Hello%20Youssef%2C%20I%20am%20interested%20in%20working%20with%20you."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>◉</span>
+            <span data-i18n="whatsappButton">Contact me on WhatsApp</span>
+          </a>
+
+          <a
+            class="btn btn-email"
+            href="mailto:yousifsaa930@gmail.com?subject=Website%20Project%20Inquiry"
+          >
+            <span>✉</span>
+            <span data-i18n="emailButton">Send me an Email</span>
+          </a>
+        </div>
+
+        <p class="contact-email">yousifsaa930@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Y<span>.</span></a>
+    <p>© <span id="year"></span> Youssef Amr. <span data-i18n="footerText">All rights reserved.</span></p>
+    <a href="#home" class="back-top" data-i18n="backTop">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
